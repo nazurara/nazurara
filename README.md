@@ -1,26 +1,23 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Zura">
+  <img src="./assets/zura-header.svg" width="100%" alt="ZURA — Information Systems Student · Game Dev">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=M+PLUS+Rounded+1c&weight=800&size=22&duration=3000&pause=800&color=FF9AD5&center=true&vCenter=true&width=600&height=45&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF!+I'm+Zura+(%EF%BD%A1%E2%80%A2%E1%B4%97%E2%80%A2%EF%BD%A1);Information+Systems+Student+%E2%9C%A6;Gamer+%C3%97+Game+Developer+%F0%9F%8E%AE;Building+my+own+games!+%E2%9C%A8" alt="typing">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nazurara&label=visitors&color=ff6fb5&style=for-the-badge" alt="visitors">
+  <img src="https://komarev.com/ghpvc/?username=nazurara&label=VISITORS&color=2478c8&style=for-the-badge" alt="visitors">
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
+## 👋 About Me
+
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="About me">
+  <img src="./assets/zura-about.svg" width="100%" alt="はじめまして ✦ nice to meet you! An Information Systems student who loves games, trying new things, and learning something new every day.">
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
 ## 🎮 My Projects
 
-<!-- ===== PROYEK 1 ===== -->
 <h3 align="center">🎮 Tower Zombie</h3>
 <p align="center">
   <a href="https://nazurara.github.io/tower-zombie/">
@@ -39,25 +36,9 @@
   <a href="https://github.com/nazurara/tower-zombie"><img src="./assets/btn-code.svg" height="52" alt="Source code"></a>
 </p>
 
-<h3 align="center">🎮 Balik</h3>
-<p align="center">
-  <a href="https://nazurara.github.io/balik/">
-    <img src="https://nazurara.github.io/balik/assets/images/preview.png" width="720" alt="Balik">
-  </a>
-</p>
-<p align="center">
-  <b>Game platformer 2D pixel art tentang Li, remaja Minang yang pulang kampung dengan berjalan kaki.</b><br>
-  <sub>JavaScript · Phaser 3</sub>
-</p>
-<p align="center">
-  <a href="https://nazurara.github.io/balik/"><img src="./assets/btn-play.svg" height="52" alt="Play now"></a>
-  &nbsp;
-  <a href="https://github.com/nazurara/balik"><img src="./assets/btn-code.svg" height="52" alt="Source code"></a>
-</p>
-
 <!--
   ===== CARA MENAMBAH PROYEK BARU =====
-  Salin blok di bawah ini (hapus tanda komentar), taruh di bawah PROYEK 1, lalu ganti:
+  Salin blok di bawah ini (hapus tanda komentar), taruh di bawah PROYEK TERAKHIR, lalu ganti:
   NAMA-PROYEK, NAMA-REPO, link gambar, dan deskripsinya.
   Kalau proyeknya tidak bisa dimainkan/dibuka di web, hapus baris tombol btn-play.
 
@@ -92,12 +73,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=nazurara&theme=radical&hide_border=true&show_icons=true&bg_color=0d1117" alt="stats">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nazurara&theme=radical&hide_border=true&layout=compact&bg_color=0d1117" alt="top languages">
+  <img height="170" src="https://github-readme-stats.shion.dev/api?username=nazurara&theme=tokyonight&hide_border=true&show_icons=true&bg_color=0b1633" alt="stats">
+  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nazurara&theme=tokyonight&hide_border=true&layout=compact&bg_color=0b1633" alt="top languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nazurara&theme=radical&hide_border=true&background=0d1117" alt="streak">
+  <img src="https://streak-stats.demolab.com/?user=nazurara&theme=tokyonight&hide_border=true&background=0b1633" alt="streak">
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="">
@@ -105,13 +86,13 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="./assets/snake-top.svg" width="100%" alt=""><br>
+  <img src="./assets/snake-top.svg" width="100%" alt="Snake game header"><br>
   <img src="https://raw.githubusercontent.com/nazurara/nazurara/output/snake-dark.svg" width="94%" alt="snake eating my contributions"><br>
-  <img src="./assets/snake-bottom.svg" width="100%" alt="">
+  <img src="./assets/snake-bottom.svg" width="100%" alt="Snake game controls">
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=M+PLUS+Rounded+1c&weight=700&size=16&pause=1500&color=B388FF&center=true&vCenter=true&width=500&lines=%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86+for+visiting!+See+you+again+%E2%99%A1" alt="thanks">
+  <img src="https://readme-typing-svg.demolab.com?font=M+PLUS+Rounded+1c&weight=700&size=16&pause=1500&color=8CCFFF&center=true&vCenter=true&width=500&lines=%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86+for+visiting!+See+you+again+%E2%99%A1" alt="thanks">
 </p>
