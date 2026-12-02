@@ -36,6 +36,26 @@
   <a href="https://github.com/nazurara/tower-zombie"><img src="./assets/btn-code.svg" height="52" alt="Source code"></a>
 </p>
 
+<br>
+
+<h3 align="center">🏠 Balik — Pulang, Sekali Lagi</h3>
+<p align="center">
+  <a href="https://nazurara.github.io/balik/">
+    <img src="./assets/balik-preview.png" width="720" alt="Balik">
+  </a>
+</p>
+<p align="center">
+  <b>A story-driven platformer about Li's long journey home to his village in West Sumatra.</b><br>
+  🏙️ City &nbsp;·&nbsp; 🌳 Forest &nbsp;·&nbsp; 🌊 River &nbsp;·&nbsp; ⛰️ Kelok Sembilan &nbsp;·&nbsp; 🌾 Rice Fields &nbsp;·&nbsp; 🏡 Village<br>
+  day–night cycle &nbsp;✦&nbsp; flashlight &nbsp;✦&nbsp; secret areas &nbsp;✦&nbsp; original Minang-style music<br>
+  <sub>JavaScript · Phaser 3</sub>
+</p>
+<p align="center">
+  <a href="https://nazurara.github.io/balik/"><img src="./assets/btn-play.svg" height="52" alt="Play now"></a>
+  &nbsp;
+  <a href="https://github.com/nazurara/balik"><img src="./assets/btn-code.svg" height="52" alt="Source code"></a>
+</p>
+
 <!--
   ===== CARA MENAMBAH PROYEK BARU =====
   Salin blok di bawah ini (hapus tanda komentar), taruh di bawah PROYEK TERAKHIR, lalu ganti:
