@@ -73,12 +73,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=nazurara&theme=tokyonight&hide_border=true&show_icons=true&bg_color=0b1633" alt="stats">
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nazurara&theme=tokyonight&hide_border=true&layout=compact&bg_color=0b1633" alt="top languages">
+  <img height="175" src="https://github-readme-stats.shion.dev/api?username=nazurara&show_icons=true&hide_border=true&border_radius=16&bg_color=0b1633&title_color=8fd3ff&icon_color=ff9fcf&text_color=dce9ff&ring_color=62c8ff" alt="stats">
+  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nazurara&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=0b1633&title_color=8fd3ff&text_color=dce9ff" alt="top languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nazurara&theme=tokyonight&hide_border=true&background=0b1633" alt="streak">
+  <img src="https://streak-stats.demolab.com/?user=nazurara&hide_border=true&border_radius=16&background=0b1633&ring=62c8ff&fire=ff9fcf&currStreakNum=ffffff&sideNums=8fd3ff&currStreakLabel=ff9fcf&sideLabels=dce9ff&dates=8ea4d6&stroke=24396e" alt="streak">
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="">
