@@ -38,7 +38,7 @@
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://nazurara.github.io/balik/"><img src="./assets/balik-preview.jpg" width="100%" alt="Balik"></a>
-<h3>🏠 Balik — Pulang, Sekali Lagi</h3>
+<h3>🏠 Balik</h3>
 <sub>A story-driven platformer about Li's long journey home to his village in West Sumatra, with a day–night cycle and Minang-style music.</sub><br>
 <sub><b>JavaScript · Phaser 3</b></sub><br><br>
 <a href="https://nazurara.github.io/balik/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/balik"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
