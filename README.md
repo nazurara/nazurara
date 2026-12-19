@@ -18,46 +18,60 @@
 
 ## 🎮 My Projects
 
+### 📱 App Projects
+
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://nazurara.github.io/grove-guardians/"><img src="./assets/grove-preview.jpg" width="100%" alt="Grove Guardians"></a>
-<h3>🌳 Grove Guardians</h3>
-<sub>Idle defense with a story, tiered hero gacha, unique hero attacks, and random weather: rain, autumn, and snow.</sub><br>
-<sub><b>JavaScript · Canvas 2D</b></sub><br><br>
-<a href="https://nazurara.github.io/grove-guardians/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/grove-guardians"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://nazurara.github.io/tower-zombie/"><img src="./assets/towerzombie-preview.jpg" width="100%" alt="Tower Zombie"></a>
-<h3>🧟 Tower Zombie</h3>
-<sub>A tower defense adventure across 4 worlds: 6 towers, Lv4 ultimate upgrades, 4 boss fights, and skill picks every wave.</sub><br>
-<sub><b>JavaScript · Phaser 3</b></sub><br><br>
-<a href="https://nazurara.github.io/tower-zombie/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/tower-zombie"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://nazurara.github.io/balik/"><img src="./assets/balik-preview.jpg" width="100%" alt="Balik"></a>
-<h3>🏠 Balik</h3>
-<sub>A story-driven platformer about Li's long journey home to his village in West Sumatra, with a day–night cycle and Minang-style music.</sub><br>
-<sub><b>JavaScript · Phaser 3</b></sub><br><br>
-<a href="https://nazurara.github.io/balik/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/balik"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://nazurara.github.io/finly/"><img src="./assets/finly-preview.jpg" width="100%" alt="Finly"></a>
+<br>
+<a href="https://nazurara.github.io/finly/"><img src="./assets/finly-preview.jpg" width="94%" alt="Finly"></a>
 <h3>🐟 Finly</h3>
-<sub>Get to know and care for betta fish: 30 real breeds, a rack of jars and aquariums to upgrade, daily check-ins, and mini games.</sub><br>
-<sub><b>Flutter · Firebase</b></sub><br><br>
+<p><sub>Pick a betta from the night-market stalls, care for it in your aquarium, collect daily lanterns, and play mini games.</sub><br><sub><b>Flutter · Firebase</b></sub></p>
 <a href="https://nazurara.github.io/finly/"><img src="./assets/btn-open.svg" height="34" alt="Open app"></a>&nbsp;<a href="https://github.com/nazurara/finly"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
+<br><br>
+</td>
+<td width="50%" align="center" valign="top">
+<br>
+<a href="https://nazurara.github.io/mobileprog/"><img src="./assets/warungminang-preview.jpg" width="94%" alt="Warung Minang"></a>
+<h3>🛍️ Warung Minang</h3>
+<p><sub>A team project marketplace for West Sumatra souvenirs from local UMKM, with buyer, seller, and admin roles, QRIS payment, and courier tracking.</sub><br><sub><b>Flutter · Firebase</b></sub></p>
+<a href="https://nazurara.github.io/mobileprog/"><img src="./assets/btn-open.svg" height="34" alt="Open app"></a>&nbsp;<a href="https://github.com/nazurara/mobileprog"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
+<br><br>
+</td>
+</tr>
+</table>
+
+<br>
+
+### 🕹️ Game Projects
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<br>
+<a href="https://nazurara.github.io/grove-guardians/"><img src="./assets/grove-preview.jpg" width="94%" alt="Grove Guardians"></a>
+<h3>🌳 Grove Guardians</h3>
+<p><sub>Idle defense with a story, tiered hero gacha, unique hero attacks, and random weather: rain, autumn, and snow.</sub><br><sub><b>JavaScript · Canvas 2D</b></sub></p>
+<a href="https://nazurara.github.io/grove-guardians/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/grove-guardians"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
+<br><br>
+</td>
+<td width="50%" align="center" valign="top">
+<br>
+<a href="https://nazurara.github.io/tower-zombie/"><img src="./assets/towerzombie-preview.jpg" width="94%" alt="Tower Zombie"></a>
+<h3>🧟 Tower Zombie</h3>
+<p><sub>A tower defense adventure across 4 worlds: 6 towers, Lv4 ultimate upgrades, 4 boss fights, and skill picks every wave.</sub><br><sub><b>JavaScript · Phaser 3</b></sub></p>
+<a href="https://nazurara.github.io/tower-zombie/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/tower-zombie"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
+<br><br>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://nazurara.github.io/mobileprog/"><img src="./assets/warungminang-preview.jpg" width="100%" alt="Warung Minang"></a>
-<h3>🛍️ Warung Minang</h3>
-<sub>A team project marketplace for West Sumatra souvenirs from local UMKM, with buyer, seller, and admin roles.</sub><br>
-<sub><b>Flutter · Firebase</b></sub><br><br>
-<a href="https://nazurara.github.io/mobileprog/"><img src="./assets/btn-open.svg" height="34" alt="Open app"></a>&nbsp;<a href="https://github.com/nazurara/mobileprog"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
+<br>
+<a href="https://nazurara.github.io/balik/"><img src="./assets/balik-preview.jpg" width="94%" alt="Balik"></a>
+<h3>🏠 Balik</h3>
+<p><sub>A story-driven platformer about Li's long journey home to his village in West Sumatra, with a day–night cycle and Minang-style music.</sub><br><sub><b>JavaScript · Phaser 3</b></sub></p>
+<a href="https://nazurara.github.io/balik/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/balik"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
+<br><br>
 </td>
 <td width="50%" align="center" valign="middle">
 <h3>✨ More coming soon</h3>
@@ -69,17 +83,19 @@
 <!--
   ===== CARA MENAMBAH PROYEK BARU =====
   1. Simpan gambar preview 800x420 (JPG) di folder assets, misalnya assets/nama-preview.jpg.
-  2. Ganti sel "More coming soon" di atas dengan blok di bawah ini (hapus tanda komentar).
-     Kalau barisnya sudah penuh (2 kartu), buat baris baru: <tr> ... </tr>.
+  2. Aplikasi masuk ke tabel "App Projects", game ke tabel "Game Projects".
+     Ganti sel "More coming soon" dengan blok di bawah ini (hapus tanda komentar),
+     atau kalau barisnya sudah penuh (2 kartu), buat baris baru: <tr> ... </tr>.
   3. Untuk aplikasi pakai btn-open.svg, untuk game pakai btn-play.svg.
      Kalau proyeknya tidak bisa dibuka di web, hapus tombol pertama.
 
 <td width="50%" align="center" valign="top">
-<a href="https://nazurara.github.io/NAMA-REPO/"><img src="./assets/nama-preview.jpg" width="100%" alt="NAMA-PROYEK"></a>
+<br>
+<a href="https://nazurara.github.io/NAMA-REPO/"><img src="./assets/nama-preview.jpg" width="94%" alt="NAMA-PROYEK"></a>
 <h3>✨ NAMA-PROYEK</h3>
-<sub>Deskripsi singkat proyek dalam satu atau dua kalimat.</sub><br>
-<sub><b>Java · MySQL</b></sub><br><br>
+<p><sub>Deskripsi singkat proyek dalam satu atau dua kalimat.</sub><br><sub><b>Java · MySQL</b></sub></p>
 <a href="https://nazurara.github.io/NAMA-REPO/"><img src="./assets/btn-play.svg" height="34" alt="Play now"></a>&nbsp;<a href="https://github.com/nazurara/NAMA-REPO"><img src="./assets/btn-code.svg" height="34" alt="Source code"></a>
+<br><br>
 </td>
 -->
 
